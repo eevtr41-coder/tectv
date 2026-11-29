@@ -1,0 +1,5 @@
+{
+  "name": "TECTV",
+  "version": "1.0.0",
+  "parameter": "content:https://tectv.online/msx/menu.json"
+}
