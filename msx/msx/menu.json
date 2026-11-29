@@ -1,0 +1,18 @@
+{
+  "type": "pages",
+  "headline": "TECTV",
+  "cache": false,
+  "pages": [
+    {
+      "items": [
+        {
+          "type": "default",
+          "layout": "0,0,4,3",
+          "title": "Luma Play",
+          "icon": "play-arrow",
+          "action": "link:https://live.4lum4.top/"
+        }
+      ]
+    }
+  ]
+}
